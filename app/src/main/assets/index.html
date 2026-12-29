@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OI NEXUS</title>
+<style>
+body {
+  margin: 0;
+  background: #080510;
+  color: white;
+  font-family: Arial, sans-serif;
+  text-align: center;
+}
+header {
+  padding: 25px;
+  color: #c084fc;
+  font-size: 28px;
+  font-weight: bold;
+}
+.core {
+  margin: 35px auto;
+  width: 150px;
+  height: 150px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #c084fc, #581c87, #080510);
+  box-shadow: 0 0 45px #a855f7;
+}
+h2 { color: #c084fc; }
+.card {
+  background: #1b1029;
+  margin: 12px;
+  padding: 20px;
+  border-radius: 15px;
+  border: 1px solid #6b21a8;
+}
+input {
+  width: 65%;
+  padding: 13px;
+  border-radius: 10px;
+  border: none;
+}
+button {
+  padding: 13px;
+  background: #9333ea;
+  color: white;
+  border: none;
+  border-radius: 10px;
+}
+#reply { padding: 15px; color: #d8b4fe; }
+</style>
+</head>
+<body>
+
+<header>OI NEXUS</header>
+<p>THINK BEYOND. CREATE BEYOND.</p>
+
+<div class="core"></div>
+
+<h2>ORIGINAL INTELLIGENCE</h2>
+<p>Your intelligence companion</p>
+
+<div class="card">🧠 OI BRAIN</div>
+<div class="card">📚 OI KNOWLEDGE</div>
+<div class="card">🤖 OI ASSISTANT</div>
+<div class="card">🎨 OI CREATION</div>
+<div class="card">💾 OI MEMORY</div>
+<div class="card">🎙️ OI VOICE</div>
+<div class="card">🚀 OI INNOVATION</div>
+
+<div class="card">
+  <h2>Talk to OI</h2>
+  <input id="question" placeholder="Ask something...">
+  <button onclick="askOI()">SEND</button>
+  <div id="reply"></div>
+</div>
+
+<script>
+function askOI() {
+  let q = document.getElementById("question").value;
+  document.getElementById("reply").innerText =
+    q ? "OI NEXUS received: " + q +
+    ". AI connection will be added in a future version." :
+    "Please enter a question.";
+}
+</script>
+
+</body>
+</html>
